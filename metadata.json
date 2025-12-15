@@ -1,0 +1,5 @@
+{
+  "name": "SmartGarage IoT Hub",
+  "description": "Un'interfaccia di controllo IoT stile Home Assistant per gestire sensori e attuatori ESP32 tramite MQTT.",
+  "requestFramePermissions": []
+}
